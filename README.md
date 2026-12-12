@@ -7,7 +7,7 @@ v1.0: doi:10.5281/zenodo.25137354 (the badge's concept DOI resolves to the lates
 An independent check of three of the 20 astronomy candidates that [Paradigma](https://paradigma.inc) released on
 its Flywheel platform on 2026-12-12 (problem "Mapping the Universe"). These are the three that public TESS, ZTF,
 Gaia DR4, SDSS and Pan-STARRS data can test in days. The tests were frozen before any target data was downloaded,
-and controls ran first. Every candidate is credited to its Paradigma node.
+and controls ran first. Every candidate is credited to its Paradigma node. Skydex follow-ups: [macrogrants/skydex#919](https://github.com/macrogrants/skydex/pull/919).
 
 ## Result
 
@@ -27,7 +27,7 @@ Two notes for Paradigma:
 
 ## Credit
 
-- **Paradigma** for the candidates and the claims tested here: Flywheel nodes B `99013a64-ebf0-4d1e-af87-f961e836c6e5`,
+- **Paradigma** and **@SinatrasC** (who posted these three on Skydex with Paradigma's Discovery Well) for the candidates and the claims tested here: Flywheel nodes B `99013a64-ebf0-4d1e-af87-f961e836c6e5`,
   C `60e81894-f77c-4acb-8f51-a12bc036a525`, E `6ced4565-6493-471d-911a-14ff8765317d`, and the follow-up on E,
   `7e6161f0-8220-4dfc-bd6e-e93a44a645ee`. Their node JSON is in `flywheel_nodes_1212/`.
 - **Cavalier et al. (2026)** for the earlier identification of C.
