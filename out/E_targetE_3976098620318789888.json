@@ -1,0 +1,93 @@
+{
+ "name": "targetE_3976098620318789888",
+ "sid": 3976098620318789888,
+ "dr4": {
+  "ra": 175.66888851604674,
+  "dec": 20.337765789844095,
+  "ref_epoch": 2017.5,
+  "parallax": 12.077354350299691,
+  "parallax_error": 1.0486997,
+  "pmra": 183.76820425218455,
+  "pmra_error": 0.7010064,
+  "pmdec": -823.4398116189309,
+  "pmdec_error": 0.4199379,
+  "pm": 843.69653,
+  "ruwe": 0.9877882,
+  "phot_g_mean_mag": 20.733452,
+  "bp_rp": 1.8005714,
+  "astrometric_n_good_obs_al": 210.0,
+  "visibility_periods_used": 17.0,
+  "astrometric_excess_noise": 0.0
+ },
+ "dr3": {
+  "ra": 175.66879974216778,
+  "dec": 20.338109582990324,
+  "parallax": null,
+  "parallax_error": null,
+  "pmra": null,
+  "pmdec": null
+ },
+ "source_errors": {
+  "nsc": "RuntimeError('NSC TAP unavailable: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\\r\\n<VOTABLE xmlns=\"http://www.ivoa.net/xml/VOTable/v1.2\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.2\">\\r\\n  <RESOURCE type=\"results\">\\r\\n    <IN')"
+ },
+ "n_detections": {
+  "PS1": 292,
+  "SDSS": 8
+ },
+ "track_nights": 30,
+ "track_moving_check_masyr": 849.1975234782436,
+ "E1": {
+  "pmra": 187.80043592972177,
+  "pmdec": -828.1711357842584,
+  "pm": 849.1975234782435,
+  "e_pmra": 6.6722698130775004,
+  "e_pmdec": 5.641730513075993,
+  "e_pm": 5.054028933895379,
+  "n_used": 62,
+  "n_nights": 30,
+  "span_yr": 9.719814779466333,
+  "epoch_min": 2005.3552361396303,
+  "epoch_max": 2015.0750509190966,
+  "by_survey": {
+   "PS1": 61,
+   "SDSS": 1
+  },
+  "pm_pre2015.5": [
+   187.80043592972177,
+   -828.1711357842584,
+   849.1975234782436,
+   9.719814779466333
+  ],
+  "pm_no_NSC": [
+   187.80043592972177,
+   -828.1711357842584,
+   849.1975234782436,
+   9.719814779466333
+  ],
+  "gaia_pm": 843.69653,
+  "gaia_pm_err": 0.4373730762051949,
+  "ref_pm": 843.8,
+  "z": 1.0639877841806595,
+  "frac": 1.0063966858002413,
+  "pass": false
+ },
+ "E2": {
+  "cat_plx": 12.077354350299691,
+  "cat_plx_err": 1.0486997,
+  "refit_error": "DataLink EPOCH_ASTROMETRY returned no data",
+  "refit": null,
+  "z_cat_vs_claim": -0.007363366881578701,
+  "pass": true
+ },
+ "E3": {
+  "plx_used": 12.077354350299691,
+  "plx_err_used": 1.36,
+  "pm_used": 849.1975234782435,
+  "v16": 299.82707725389673,
+  "v50": 333.51290157938,
+  "v84": 375.90242804624296,
+  "v_point": 333.31765114791193,
+  "frac_nonpos_plx": 0.0,
+  "pass": true
+ }
+}

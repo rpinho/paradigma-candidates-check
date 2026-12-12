@@ -1,0 +1,2 @@
+source_id,ra,dec,ref_epoch,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,pm,ruwe,phot_g_mean_mag,bp_rp,astrometric_n_good_obs_al,visibility_periods_used,astrometric_excess_noise
+3976098620318789888,175.66888851604674,20.337765789844095,2017.5,12.077354350299691,1.0486997,183.76820425218455,0.7010064,-823.4398116189309,0.4199379,843.69653,0.9877882,20.733452,1.8005714,210,17,0.0

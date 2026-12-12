@@ -1,0 +1,176 @@
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+TAP 503 <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<style type="text/css">
+body { background-color: white; color: black; }
+h2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }
+ul, ol { margin-left: 2em; margin-top: 0.2em; text-align: justify; }
+li { margin-bottom: 0.2em; margin-top: 0; }
+p, p.listheader {
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+TAP 408 <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="ERROR">
+Job timeout/aborted.
+</INFO>
+<INFO name="HttpErrorCode" value="408"/>
+<INFO name="Action" value="Handling request"/>
+</RESOURCE>
+</VOTABLE>
+
+===== B
+  VSX: []
+  GaiaDR3_vari_summary: []
+  GaiaDR3_vari_EB: []
+  Chen2020_ZTF_periodic: []
+  TESS_EB_Prsa2022: []
+  GentileFusillo2021_WD: []
+  ASASSN_vars: []
+  ATLAS_vars_Heinze2018: []
+  Rebassa_WDMS: []
+  all_vizier_tables: "error ChunkedEncodingError(ProtocolError('Response ended prematurely'))"
+  SIMBAD: "error DALServiceError: Unable to access the capabilities endpoint at:\n- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found\n- https://simbad.cds.unistra.fr/simbad/capabilities: 40"
+  GaiaDR4_vari_summary: "error RuntimeError('TAP failed prior/B_vari_summary')"
+  GaiaDR4_vari_rotation_modulation: [{"solution_id": 375733909536726933, "source_id": 5589555964705650048, "num_segments": 3, "segments_start_time": "(2486.683474891669, 2518.3447187676447, 1764.9992743871014)", "segments_end_time": "(2623.69714940163, 2653.36375327818, 3660.868566466566)", "segments_colour_mag_intercept": "(NaN, NaN, 0.26096305)", "segments_colour_mag_intercept_error": "(NaN, NaN, 1.1556913)", "segments_colour_mag_slope": "(NaN, NaN, 0.038844123)", "segments_colour_mag_slope_error": "(NaN, NaN, 0.08724678)", "segments_correlation_coefficient": "(NaN, NaN, 0.05002858)", "segments_correlation_significance": "(NaN, NaN, 0.6573775)", "num_outliers": 2, "outliers_time": "(2960.2630708899223, 3435.4406233751347)", 
+  GaiaDR4_vari_eclipsing_binary: []
+  GaiaDR4_vari_short_timescale: []
+  GaiaDR4_vari_compact_companion: []
+  GaiaDR4_vari_classifier_result: [{"solution_id": 375733909536726933, "source_id": 5589555964705650048, "classifier_name": "Ovr", "classifier_best_class_name": "SOLARLIKE", "classifier_best_class_prob": 0.8722198, "used_in_training": false, "prob_acep": 4.4107437e-06, "prob_acv": 0.000315547, "prob_acyg": 3.5762787e-06, "prob_agn": 8.34465e-07, "prob_arrd": 5.6028366e-06, "prob_bcep": 3.8146973e-06, "prob_be_gcas": 6.914139e-06, "prob_blap": 9.536743e-07, "prob_blazar": 2.503395e-06, "prob_cep": 6.7949295e-06, "prob_cp": 4.1365623e-05, "prob_cv": 8.34465e-07, "prob_dcep": 7.5101852e-06, "prob_dsct_sxphe": 0.00028949976, "prob_ea_eb": 0.019876301, "prob_ecl": 0.29910535, "prob_ell": 0.00017684698, "prob_ep": 9.36985e-05, "pr
+  GaiaDR4_nss_two_body_orbit: [{"solution_id": 4329405996008423489, "source_id": 5589555964705650048, "solution_type": "SB1", "subtype": "Elliptical", "bit_index": 127, "obj_func_value": 105.24609, "gof": 6.317028, "significance": 25.71006, "efficiency": 0.28541738, "bic": 0.0, "flags": 0, "correlations": "(-0.1359551, 0.13867006, -0.066720754, -0.19656405, 0.20533723, -0.40897113, 0.05212665, 0.31177244, -0.35061672, 0.21405552, 0.061979175, 0.31384808, -0.34422937, 0.19878484, 0.9993773)", "period": 1.560899888405372, "period_error": 1.9864956e-05, "t_periastron": -0.2961405191095106, "t_periastron_error": 0.23680572, "eccentricity": 0.0355404331451833, "eccentricity_error": 0.04036084, "arg_periastron": 262.5782190703
+===== C
+  VSX: "error RemoteServiceError(\"The database is not currently reachable.  -- no connection Report from: stdb_pg,     Status: STDB_ERR Postgres connect error  -- no connection Report from: stdb_pg_conn,     "
+  GaiaDR3_vari_summary: []
+  GaiaDR3_vari_EB: "error RemoteServiceError(\"The database is not currently reachable.  -- no connection Report from: stdb_pg,     Status: STDB_ERR Postgres connect error  -- no connection Report from: stdb_pg_conn,     "
+  Chen2020_ZTF_periodic: "error RemoteServiceError(\"The database is not currently reachable.  -- no connection Report from: stdb_pg,     Status: STDB_ERR Postgres connect error  -- no connection Report from: stdb_pg_conn,     "
+  TESS_EB_Prsa2022: "error RemoteServiceError(\"  -- no connection Report from: stdb_pg,     Status: STDB_ERR Postgres connect error  -- no connection Report from: stdb_pg_conn,     Status: STDB_ERR Couldn't connect with s"
+  GentileFusillo2021_WD: "error RemoteServiceError(\"  -- no connection Report from: stdb_pg,     Status: STDB_ERR Postgres connect error  -- no connection Report from: stdb_pg_conn,     Status: STDB_ERR Couldn't connect with s"
+  ASASSN_vars: []
+  ATLAS_vars_Heinze2018: "error RemoteServiceError(\"The database is not currently reachable.  -- no connection Report from: stdb_pg,     Status: STDB_ERR Postgres connect error  -- no connection Report from: stdb_pg_conn,     "
+  Rebassa_WDMS: "error RemoteServiceError(\"  -- no connection Report from: stdb_pg,     Status: STDB_ERR Postgres connect error  -- no connection Report from: stdb_pg_conn,     Status: STDB_ERR Couldn't connect with s"
+  all_vizier_tables: "error ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=60)\"))"
+  SIMBAD: "error DALServiceError: Unable to access the capabilities endpoint at:\n- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found\n- https://simbad.cds.unistra.fr/simbad/capabilities: 40"
+  GaiaDR4_vari_summary: []
+  GaiaDR4_vari_rotation_modulation: []
+  GaiaDR4_vari_eclipsing_binary: []
+  GaiaDR4_vari_short_timescale: [{"solution_id": 375733909536726933, "source_id": 3788606324138190848, "amplitude_estimate": 2.7662346, "number_of_fov_transits": 78, "mean_of_fov_abbe_values": 0.9460122, "variogram_num_points": 1, "variogram_char_timescales": "(0.5)", "variogram_values": "(0.1412902645115442)", "frequency": 57.41327667236328}]
+  GaiaDR4_vari_compact_companion: []
+  GaiaDR4_vari_classifier_result: [{"solution_id": 375733909536726933, "source_id": 3788606324138190848, "classifier_name": "Ovr", "classifier_best_class_name": "ECL", "classifier_best_class_prob": 0.9980866, "used_in_training": false, "prob_acep": 8.583069e-06, "prob_acv": 7.2717667e-06, "prob_acyg": 3.9339066e-06, "prob_agn": 2.861023e-06, "prob_arrd": 6.67572e-06, "prob_bcep": 6.556511e-06, "prob_be_gcas": 2.2172928e-05, "prob_blap": 0.000101447105, "prob_blazar": 5.722046e-06, "prob_cep": 7.5101852e-06, "prob_cp": 2.503395e-05, "prob_cv": 0.026710749, "prob_dcep": 1.3113022e-06, "prob_dsct_sxphe": 6.663799e-05, "prob_ea_eb": 0.98758614, "prob_ecl": 0.9980866, "prob_ell": 1.847744e-05, "prob_ep": 2.2649765e-06, "prob_ew":
+  GaiaDR4_nss_two_body_orbit: []
+===== E
+  VSX: []
+  GaiaDR3_vari_summary: []
+  GaiaDR3_vari_EB: []
+  Chen2020_ZTF_periodic: []
+  TESS_EB_Prsa2022: []
+  GentileFusillo2021_WD: []
+  ASASSN_vars: []
+  ATLAS_vars_Heinze2018: []
+  Rebassa_WDMS: []
+  all_vizier_tables: "error ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=60)\"))"
+  SIMBAD: "error DALServiceError: Unable to access the capabilities endpoint at:\n- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found\n- https://simbad.cds.unistra.fr/simbad/capabilities: 40"
+  GaiaDR4_vari_summary: "error RuntimeError('TAP failed prior/E_vari_summary')"
+  GaiaDR4_vari_rotation_modulation: []
+  GaiaDR4_vari_eclipsing_binary: []
+  GaiaDR4_vari_short_timescale: []
+  GaiaDR4_vari_compact_companion: []
+  GaiaDR4_vari_classifier_result: []
+  GaiaDR4_nss_two_body_orbit: []

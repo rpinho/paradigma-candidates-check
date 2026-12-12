@@ -1,0 +1,383 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-12T21:52:22 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-12T21:52:22	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx%2CII%2F366%2CI%2F358%2Fveb%2CJ%2FMNRAS%2F508%2F3877%2CII%2F349%2CJ%2FApJS%2F258%2F16%2CJ%2FApJS%2F249%2F18&-c=110.921898+-36.682117&-c.rs=5&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=7	
+#  7 catalogues with potential matches were examined.
+#
+#INFO	-c=110.921898-36.682117,rs=5.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_102027
+#Name: B/vsx
+#Title: AAVSO International Variable Star Index VSX (Watson+, 2006-)
+#INFO	ivoid=ivo://cds.vizier/b/vsx	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/b/vsx	    IVOID of underlying data collection
+#INFO	creator=Watson C.	    First author or institution
+#INFO	cites=bibcode:2006SASS...25...47W	    Article or Data origin sources
+#INFO	journal=SASS	    Journal name
+#INFO	original_date=2006	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/B/vsx	    Dataset landing page
+#INFO	publication_date=2026-10-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	B_vsx_vsx:
+#Name: B/vsx/vsx
+#Title: Variable Star indeX, Version 2026-10-18 (\originalcolumnnames)
+#Column	OID	(I8)	Internal identifier, can be used to link out to the VSX database (1)	[ucd=meta.id]
+#Column	Name	(A30)	Variable star identifier	[ucd=meta.id;meta.main]
+#Column	V	(I1)	Variability flag (2) (VarFlag)	[ucd=src.var]
+#Column	RAJ2000	(F9.5)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Type	(A30)	? Variability type, ariability type, as in GCVS catalog Variability type (see details of VSX type list)	[ucd=src.class]
+#Column	l_max	(A1)	? Limit flag on max (LimitFlagOnMax)	[ucd=meta.code.error;src.var.amplitude]
+#Column	max	(F7.3)	[-6.0/25.2]? Magnitude at maximum, or amplitude (MagMax)	[ucd=src.var.amplitude]
+#Column	u_max	(A1)	? Uncertainty flag on max (MaxUncertaintyFlag)	[ucd=meta.code.error;src.var.amplitude]
+#Column	n_max	(A10)	? Passband on max magnitude (4) (MaxPassband)	[ucd=meta.note;src.var.amplitude]
+#Column	f_min	(A1)	? Flag to indicate an amplitude (MinIsAmplitude)	[ucd=meta.code;src.var.amplitude]
+#Column	l_min	(A1)	? Limit flag on min (LimitFlagOnMin)	[ucd=meta.code.error;src.var.amplitude]
+#Column	min	(F7.3)	[-0.02/28.0]? Magnitude at minimum, or amplitude (MagMin)	[ucd=src.var.amplitude]
+#Column	u_min	(A1)	? Uncertainty flag on min (MinUncertaintyFlag)	[ucd=meta.code.error;src.var.amplitude]
+#Column	n_min	(A8)	? Passband on min magnitude (MinPassband)	[ucd=meta.note;src.var.amplitude]
+#Column	l_Period	(A1)	? Limit flag on period (3) (LimitFlagOnPeriod)	[ucd=time.period]
+#Column	Period	(F19.12)	[0.0/27400.0]? Period of the variable in days	[ucd=time.period]
+#Column	u_Period	(A1)	? Uncertainty flag on Period (3) (PeriodUncertaintyFlag)	[ucd=meta.code.error]
+#Column	Sp	(A29)	? Spectral type (SpectralType)	[ucd=src.spType]
+
+#RESOURCE=yCat_2366
+#Name: II/366
+#Title: ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)
+#INFO	ivoid=ivo://cds.vizier/ii/366	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/366	    IVOID of underlying data collection
+#INFO	creator=Jayasinghe T.	    First author or institution
+#INFO	cites=bibcode:2018MNRAS.477.3145J	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/366	    Dataset landing page
+#INFO	publication_date=2024-09-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_366_catv2021:
+#Name: II/366/catv2021
+#Title: ASAS-SN catalog of variable stars (from the ASAS-SN Variable Stars Database (AVSD); http://asas-sn.osu.edu/variables on 10-Sep-2024) (08-Oct-2021 version)
+#Column	ASASSN-V	(A19)	ASAS-SN identifier (JHHMMSS.ss+DDMMSS.s) (asassn_name)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Vmag	(F5.2)	[1.64/18.89] Mean Johnson V-band magnitude (mean_vmag)	[ucd=phot.mag;em.opt.V]
+#Column	Amp	(F5.2)	[0/11.31] Amplitude (amplitude)	[ucd=phot.mag]
+#Column	Per	(E11.4)	[0.03/1923]? Period (period)	[ucd=time.period]
+#Column	Type	(a8)	Variability type (variable_type) (1)	[ucd=meta.note]
+#Column	Prob	(F6.3)	[0.19/1]? Classification probability (class_probability)	[ucd=meta.code.class;stat.probability]
+#Column	HJD	(F13.5)	Heliocentric Julian Date (epoch_hjd)	[ucd=time.epoch]
+#Column	Plx	(F8.4)	[-84.9/317]? Gaia DR2 parallax (parallax)	[ucd=pos.parallax]
+#Column	e_Plx	(F7.4)	[0.007/4.4]? Parallax uncertainty (parallax_error)	[ucd=stat.error;pos.parallax]
+#Column	pmRA	(F9.3)	[-3259/4003]? Gaia proper motion in right ascension direction (pmRA*cosDE) (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)	[0.005/5]? Error on pmRA (pmra_error)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	[-5818/1793]? Gaia proper motion in declination direction (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	[0.007/4.5]? Error on pmDE (pmdec_error)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	Vt	(F12.5)	[0.003/418426]? Microturbulent velocity (vt)	[ucd=phys.veloc]
+#Column	Dist	(F11.5)	[1.3/62100]? Distance (dist)	[ucd=pos.distance;pos.heliocentric]
+#Column	WISEA	(A19)	AllWISE identifier (JHHMMSS.ss+DDMMSS.s) (allwise_id)	[ucd=meta.id.cross]
+#Column	J-K	(F6.3)	[-9.6/9.7]? J-K color index (j_k)	[ucd=phot.color;em.IR.J;em.IR.K]
+#Column	W1-W2	(F6.3)	[-6.9/8]? W1-W2 color index (w1_w2)	[ucd=phot.color;em.IR;em.IR]
+#Column	APASS	(I8)	[542/61176398]? APASS identifier (apass_dr9_id)	[ucd=meta.id.cross]
+#Column	B-V	(F6.3)	[-3.4/9.81]? B-V color index (b_v)	[ucd=phot.color;em.opt.B;em.opt.V]
+#Column	E(B-V)	(F7.3)	[0.003/143.6] Reddening E(B-V) (e_b_v)	[ucd=phot.color.excess]
+#Column	Ref	(A3)	Reference (reference) (2)	[ucd=meta.ref;pos.frame]
+#Column	GaiaDR3	(I19)	? Gaia EDR3 source ID (edr3_source_id)	[ucd=meta.id.cross]
+#Column	GALEX	(A16)	GALEX identifier (JHHMMSS.s+DDMMSS) (galex_id)	[ucd=meta.id.cross]
+#Column	TIC	(I11)	? TIC identifier (tic_id)	[ucd=meta.id.cross]
+#Column	pm	(F8.3)	[0.006/7062]? Gaia EDR3 total proper motion (pm)	[ucd=pos.pm]
+#Column	URL	(A3)	Display the ASASSN online data (https://asas-sn.osu.edu/variables) for this object	[ucd=meta.ref.url]
+#Column	2M	(A2)	Display the 2MASS data (Cutri+ 2003, II/246) within 2"	[ucd=meta.ref.url]
+
+#RESOURCE=yCat_1358
+#Name: I/358
+#Title: Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/358	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/358	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1358....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/358	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1358	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_358_veb:
+#Name: I/358/veb
+#Title: Properties of the eclipsing binaries resulting from the variability analysis (vari_eclipsing_binary)
+#Column	Source	(I19)	Unique source identifier (source_id)	[ucd=meta.id;meta.main]
+#Column	SolID	(I18)	Solution Identifier (solution_id)	[ucd=stat.error]
+#Column	Rank	(F11.8)	[0/1] Number between 0 (worst) and 1 (best) (global_ranking)	[ucd=stat.error]
+#Column	TimeRef	(F18.13)	Reference time used for the geometric model fit, JD-2455197.5 (reference_time)	[ucd=stat.error]
+#Column	Freq	(F22.19)	Frequency of geometric model of the eclipsing binary light curve (frequency)	[ucd=src.orbital]
+#Column	magModRef	(F10.7)	Magnitude reference level of geometric model (geom_model_reference_level)	[ucd=stat.error]
+#Column	PhaseGauss1	(D13.6)	? Phase of the Gaussian 1 component (geom_model_gaussian1_phase)	[ucd=stat.error]
+#Column	sigPhaseGauss1	(D14.7)	? Standard deviation [phase] of Gaussian 1 component (geom_model_gaussian1_sigma)	[ucd=stat.error]
+#Column	DepthGauss1	(D14.7)	? Magnitude depth of Gaussian 1 component (geom_model_gaussian1_depth)	[ucd=src.var.amplitude]
+#Column	PhaseGauss2	(D13.6)	? Phase of Gaussian 2 component (geom_model_gaussian2_phase)	[ucd=stat.error]
+#Column	sigPhaseGauss2	(D14.7)	? Standard deviation [phase] of Gaussian 2 component (geom_model_gaussian2_sigma)	[ucd=stat.error]
+#Column	DepthGauss2	(D13.6)	? Magnitude depth of Gaussian2 component (geom_model_gaussian2_depth)	[ucd=src.var.amplitude]
+#Column	AmpCHP	(D14.7)	? Amplitude of the cosine component with half the period of the geometric model (geom_model_cosine_half_period_amplitude)	[ucd=src.var.amplitude]
+#Column	PhaseCHP	(F13.10)	? Reference phase of the cosine component with half the period of the geometric model (geom_model_cosine_half_period_phase)	[ucd=stat.error]
+#Column	ModelType	(a41)	Type of geometrical model of the light curve (model_type) (1)	[ucd=meta.code.class]
+#Column	Nparam	(I1)	[4/9] Number of free parameters of the geometric model (num_model_parameters)	[ucd=stat.fit.param]
+#Column	rchi2	(F15.9)	Reduced Chi2 of the geometrical model fit (reduced_chi2)	[ucd=stat.fit.chi2]
+#Column	PhaseE1	(D13.6)	? Primary eclipse: phase at geometrically deepest point (derived_primary_ecl_phase)	[ucd=stat.error]
+#Column	DurE1	(D14.7)	? Primary eclipse: duration [phase fraction] (derived_primary_ecl_duration)	[ucd=stat.error]
+#Column	DepthE1	(F13.10)	? Primary eclipse: depth (derived_primary_ecl_depth)	[ucd=src.var.amplitude]
+#Column	PhaseE2	(D13.6)	? Secondary eclipse: phase at geometrically second deepest point (derived_secondary_ecl_phase)	[ucd=stat.error]
+#Column	DurE2	(D13.6)	? Secondary eclipse: duration [phase fraction] (derived_secondary_ecl_duration)	[ucd=stat.error]
+#Column	DepthE2	(D13.6)	? Secondary eclipse: depth (derived_secondary_ecl_depth)	[ucd=src.var.amplitude]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+
+#RESOURCE=yCat_75083877
+#Name: J/MNRAS/508/3877
+#Title: Catalogue of white dwarfs in Gaia EDR3 (Gentile+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/508/3877	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/508/3877	    IVOID of underlying data collection
+#INFO	creator=Gentile Fusillo N.P.	    First author or institution
+#INFO	cites=bibcode:2021MNRAS.508.3877G	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/508/3877	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.75083877	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-08-21	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_508_3877_maincat:
+#Name: J/MNRAS/508/3877/maincat
+#Title: White dwarf main catalog
+#Column	WDJname	(A23)	WD name (JHHMMSS.ss+DDMMSS.ss) equinox and epoch 2000 (G1)	[ucd=meta.id;meta.main]
+#Column	GaiaEDR3	(I19)	Gaia EDR3 source_id (source_id)	[ucd=meta.id]
+#Column	RA_ICRS	(F15.11)	Gaia EDR3 Barycentric right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Gaia EDR3 Barycentric declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Plx	(F10.4)	Gaia EDR3 Absolute stellar parallax at Ep=2016.0 (parallax)	[ucd=pos.parallax]
+#Column	Pwd	(F9.6)	The probability of being a white dwarf (Pwd)	[ucd=stat.fit.goodness]
+#Column	pmRA	(F9.3)	Gaia EDR3 Proper motion in RA, pmRA*cosDE (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	Gaia EDR3 Proper motion in DE (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	Gmag	(F7.4)	G-band mean magnitude (Vega) (phot_g_mean_mag)	[ucd=phot.mag;em.opt]
+#Column	BPmag	(F7.4)	Integrated BP mean magnitude (Vega) (phot_bp_mean_mag)	[ucd=phot.mag;em.opt.B]
+#Column	RPmag	(F7.4)	Integrated RP mean magnitude (Vega) (phot_rp_mean_mag)	[ucd=phot.mag;em.opt.R]
+#Column	TeffH	(F9.2)	? Effective temperature from fitting the dereddened G, BP, and RP absolute fluxes with pure-H model atmospheres (teff_H)	[ucd=phys.temperature.effective]
+#Column	loggH	(F9.6)	? Log of surface gravity from fitting the dereddened G, BP, and RP absolute fluxes with pure-H model atmospheres (logg_H)	[ucd=phys.gravity]
+#Column	MassH	(F9.6)	? Stellar mass resulting from the adopted mass-radius relation and best fit parameters (mass_H)	[ucd=phys.mass]
+#Column	TeffHe	(F9.2)	? Effective temperature from fitting the dereddened G, BP, and RP absolute fluxes with pure-He model atmospheres (teff_He)	[ucd=phys.temperature.effective]
+#Column	loggHe	(F9.6)	? Log of surface gravity from fitting the dereddened G, BP, and RP absolute fluxes (logg_He)	[ucd=phys.gravity]
+#Column	MassHe	(F9.6)	? Stellar mass resulting from the adopted mass-radius relationand best fit parameters (mass_He)	[ucd=phys.mass]
+#Column	rgeo	(F15.8)	Median of the geometric distance posterior (Bailer-Jones et al., 2021AJ....161..147B, Cat. I/352) (r_med_geo)	[ucd=pos.distance]
+#Column	rpgeo	(F15.8)	? Median of the photogeometric distance posterior (Bailer-Jones et al., 2021AJ....161..147B, Cat. I/352) (r_med_photogeo)	[ucd=pos.distance]
+#Column	SDSS12	(A19)	SDSS object name if available (SDSS + J2000 coordinates) (SDSS12)	[ucd=meta.id]
+#Column	umag	(F6.3)	? SDSS u band magnitude	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F6.3)	? SDSS g band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	? SDSS r band magnitude	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)	? SDSS i band magnitude	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F6.3)	? SDSS z band magnitude	[ucd=phot.mag;em.opt.I]
+#Column	_RA.icrs	(F15.11)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F15.11)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]
+#Table	J_MNRAS_508_3877_sdssspec:
+#Name: J/MNRAS/508/3877/sdssspec
+#Title: Gaia-SDSS spectroscopic sample
+#Column	WDJname	(A23)	WD name (JHHMMSS.ss+DDMMSS.ss) equinox and epoch 2000 (G1)	[ucd=meta.id;meta.main]
+#Column	GaiaEDR3	(I19)	Gaia EDR3 source_id (source_id)	[ucd=meta.id]
+#Column	RA_ICRS	(F15.11)	Gaia EDR3 Barycentric right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Gaia EDR3 Barycentric declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Plx	(F10.4)	Gaia EDR3 Absolute stellar parallax at Ep=2016.0 (parallax)	[ucd=pos.parallax]
+#Column	Pwd	(F9.6)	? Probability of being a white dwarf	[ucd=stat.fit.goodness]
+#Column	PHwd	(I1)	? Probability of being a white dwarf based on reduced proper motion	[ucd=stat.fit.goodness]
+#Column	Gmag	(F7.4)	G-band mean magnitude (Vega) (phot_g_mean_mag)	[ucd=phot.mag;em.opt]
+#Column	BPmag	(F7.4)	Integrated BP mean magnitude (Vega) (phot_bp_mean_mag)	[ucd=phot.mag;em.opt.B]
+#Column	RPmag	(F7.4)	Integrated RP mean magnitude (Vega) (phot_rp_mean_mag)	[ucd=phot.mag;em.opt.R]
+#Column	TeffH	(F9.2)	? Effective temperature from fitting the dereddened G, BP, and RP absolute fluxes with pure-H model atmospheres ((teff_H)	[ucd=phys.temperature.effective]
+#Column	loggH	(F9.6)	? Log of surface gravity from fitting the dereddened G, BP, and RP absolute fluxes with pure-H model atmospheres ((logg_H)	[ucd=phys.gravity]
+#Column	MassH	(F9.6)	? Stellar mass resulting from the adopted mass-radius relationand best fit parameters (mass_H)	[ucd=phys.mass]
+#Column	TeffHe	(F9.2)	? Effective temperature from fitting the dereddened G, BP, and RP absolute fluxes with pure-He model atmospheres (teff_He)	[ucd=phys.temperature.effective]
+#Column	loggHe	(F9.6)	? Log of surface gravity from fitting the dereddened G, BP, and RP absolute fluxes with pure-He model atmospheres (logg_He)	[ucd=phys.gravity]
+#Column	MassHe	(F9.6)	? Stellar mass resulting from the adopted mass-radius relationand best fit parameters (mass_He)	[ucd=phys.mass]
+#Column	SDSS12	(A19)	SDSS object name if available (SDSS + J2000 coordinates) (SDSS12)	[ucd=meta.id]
+#Column	umag	(F6.3)	? SDSS u band magnitude	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F6.3)	? SDSS g band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	? SDSS r band magnitude	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)	? SDSS i band magnitude	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F6.3)	? SDSS z band magnitude	[ucd=phot.mag;em.opt.I]
+#Column	SDSSsep	(F9.6)	? Angular separation between the Gaia source and its associated SDSS object, after coordinate propagation (SDSS_separation)	[ucd=pos.angDistance]
+#Column	specClass	(a6)	Classification of the object based on a visual inspection of the SDSS spectrum (spec_class) (1)	[ucd=src.class]
+#Column	Sp	(A2)	Interactive spectrum from SDSS-DR12	[ucd=meta.ref.url]
+#Table	J_MNRAS_508_3877_rpm_ext:
+#Name: J/MNRAS/508/3877/rpm_ext
+#Title: Reduced proper motion extension catalog
+#Column	WDJname	(A22)	WD name (JHHMMSS.ss+DDMMSS.ss) equinox and epoch 2000 (G1)	[ucd=meta.id;meta.main]
+#Column	GaiaEDR3	(I19)	Gaia EDR3 source_id (source_id)	[ucd=meta.id]
+#Column	RA_ICRS	(F15.11)	Gaia EDR3 Barycentric right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Gaia EDR3 Barycentric declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Plx	(F10.4)	Gaia EDR3 Absolute stellar parallax at Ep=2016.0 (parallax)	[ucd=pos.parallax]
+#Column	PHwd	(F9.6)	The probability of being a white dwarf (PHwd)	[ucd=stat.fit.goodness]
+#Column	pmRA	(F9.3)	Gaia EDR3 Proper motion in RA, pmRA*cosDE (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	Gaia EDR3 Proper motion in DE (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	Gmag	(F7.4)	G-band mean magnitude (Vega) (phot_g_mean_mag)	[ucd=phot.mag;em.opt]
+#Column	BPmag	(F7.4)	Integrated BP mean magnitude (Vega) (phot_bp_mean_mag)	[ucd=phot.mag;em.opt.B]
+#Column	RPmag	(F7.4)	Integrated RP mean magnitude (Vega) (phot_rp_mean_mag)	[ucd=phot.mag;em.opt.R]
+#Column	SDSS12	(A19)	SDSS object name if available (SDSS + J2000 coordinates) (SDSS12)	[ucd=meta.id]
+#Column	umag	(F6.3)	? SDSS u band magnitude	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F6.3)	? SDSS g band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	? SDSS r band magnitude	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)	? SDSS i band magnitude	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F6.3)	? SDSS z band magnitude	[ucd=phot.mag;em.opt.I]
+#Column	_RA.icrs	(F15.11)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F15.11)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]
+
+#RESOURCE=yCat_2349
+#Name: II/349
+#Title: The Pan-STARRS release 1 (PS1) Survey - DR1 (Chambers+, 2016)
+#INFO	ivoid=ivo://cds.vizier/ii/349	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/349	    IVOID of underlying data collection
+#INFO	creator=Chambers K.C. et al.	    First author or institution
+#INFO	cites=bibcode:2016arXiv161205560C	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/349	    Dataset landing page
+#INFO	publication_date=2024-06-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_349_ps1:
+#Name: II/349/ps1
+#Title: Pan-STARRS DR1 catalogue, output (on a total of 1,919,106,885 sources)
+#Column	RAJ2000	(F13.9)	Right ascension (J2000) (weighted mean) at epoch "Epoch" (raMean) (1)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F13.9)	Declination (J2000) (weighted mean) at epoch "Epoch" (decMean) (1)	[ucd=pos.eq.dec;meta.main]
+#Column	objID	(I18)	Unique object identifier (objID)	[ucd=meta.id;meta.main]
+#Column	f_objID	(I10)	Information flag bitmask indicating details of the photometry (objInfoFlag) (2)	[ucd=meta.code]
+#Column	Qual	(I3)	Subset of objInfoFlag denoting whether this object is real or a likely false positive (qualityFlag) (3)	[ucd=meta.code.qual]
+#Column	e_RAJ2000	(F12.4)	? Right ascension standard deviation from single epoch detections (raMeanErr)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(F12.4)	? Declination standard deviation from single epoch detections (decMeanErr)	[ucd=stat.error;pos.eq.dec]
+#Column	Epoch	(F15.9)	? Modified Julian Date (MJD) of the mean epoch (epochMean)	[ucd=time.epoch]
+#Column	Ns	(I2)	[0/50] Number of stack detections (nStackDetections)	[ucd=meta.number]
+#Column	Nd	(I3)	[3/369] Number of single epoch detections in all filters (nDetections)	[ucd=meta.number]
+#Column	gmag	(F8.4)	[-33/33]? Mean PSF AB magnitude from g filter (4866{AA}) detections (gMeanPSFMag)	[ucd=phot.mag;em.opt.B]
+#Column	e_gmag	(F7.4)	[0/0.5]? Error in gmag (gMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	gKmag	(F7.4)	? Mean Kron (1980) AB magnitude from g filter detections (gMeanKronMag)	[ucd=phot.mag;em.opt.B]
+#Column	e_gKmag	(F7.4)	? Error in gKmag (gMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	gFlags	(I8)	Information flag bitmask for mean object from g filter detections (gFlags) (4)	[ucd=meta.code]
+#Column	rmag	(F7.4)	[-6/30]? Mean PSF AB magnitude from r filter (6215{AA}) detections (rMeanPSFMag)	[ucd=phot.mag;em.opt.R]
+#Column	e_rmag	(F7.4)	[0/0.5]? Error in rmag (rMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	rKmag	(F7.4)	? Mean Kron (1980) AB magnitude from r filter detections (rMeanKronMag)	[ucd=phot.mag;em.opt.R]
+#Column	e_rKmag	(F7.4)	? Error in rKmag (rMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	rFlags	(I8)	Information flag bitmask for mean object from r filter detections (rFlags) (4)	[ucd=meta.code]
+#Column	imag	(F7.4)	[-5/30]? Mean PSF AB magnitude from i filter (7545{AA}) detections (iMeanPSFMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_imag	(F7.4)	[0/0.5]? Error in imag (iMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	iKmag	(F7.4)	? Mean Kron (1980) AB magnitude from i filter detections (iMeanKronMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_iKmag	(F7.4)	? Error in iKmag (iMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	iFlags	(I8)	Information flag bitmask for mean object from i filter detections (iFlags) (4)	[ucd=meta.code]
+#Column	zmag	(F7.4)	[-5/29]? Mean PSF AB magnitude from z filter (8679{AA}) detections (zMeanPSFMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_zmag	(F7.4)	[0/0.5]? Error in zmag (zMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	zKmag	(F7.4)	? Mean Kron (1980) AB magnitude from z filter detections (zMeanKronMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_zKmag	(F7.4)	? Error in zKmag (zMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	zFlags	(I8)	Information flag bitmask for mean object from z filter detections (zFlags) (4)	[ucd=meta.code]
+#Column	ymag	(F7.4)	[-5/29]? Mean PSF AB magnitude from y filter (9633{AA}) detections (yMeanPSFMag)	[ucd=phot.mag;em.IR.J]
+#Column	e_ymag	(F7.4)	[0/0.5]? Error in ymag (yMeanPSFMagErr)	[ucd=stat.error;phot.mag;em.IR.J]
+#Column	yKmag	(F7.4)	? Mean Kron (1980) AB magnitude from y filter detections (yMeanKronMag)	[ucd=phot.mag;em.IR.J]
+#Column	e_yKmag	(F7.4)	? Error in yKmag (yMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	yFlags	(I8)	Information flag bitmask for mean object from y filter detections (yFlags) (4)	[ucd=meta.code]
+
+#RESOURCE=yCat_22580016
+#Name: J/ApJS/258/16
+#Title: TESS Eclipsing Binary stars. I. Sectors 1-26 (Prsa+, 2022)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/258/16	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/258/16	    IVOID of underlying data collection
+#INFO	creator=Prsa A.	    First author or institution
+#INFO	cites=bibcode:2022ApJS..258...16P	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/258/16	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22580016	    Dataset identifier that can be used for citation
+#INFO	publication_date=2022-12-16	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_258_16_tess-ebs:
+#Name: J/ApJS/258/16/tess-ebs
+#Title: The Eclipsing Binary stars (TESS-EBs) catalog
+#Column	TIC	(A10)	[91961/2046417955] TESS input catalog (TIC) identification number (tess_id)	[ucd=meta.id;meta.main]
+#Column	m_TIC	(I1)	[1/2] Enumerates distinct ephemerides associated with a single TIC (signal_id) (1)	[ucd=meta.code.multip]
+#Column	RAJ2000	(F14.10)	Right ascension (J2000) (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F14.10)	[-87.67/87.56] Declination (J2000) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F9.3)	[-1114/419]? Proper motion in right ascension from TIC	[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F8.3)	[-991/1200]? Proper motion in declination from TIC (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	Tmag	(F6.3)	[2.28/17.66] TESS magnitude from TIC	[ucd=phot.mag;em.opt]
+#Column	BJD0	(F11.6)	[1322/2142]? Barycentric Julian Date of the first primary eclipse; BJD0-2457000	[ucd=time.epoch]
+#Column	e_BJD0	(D13.6)	[0/12.73]? BJD0 uncertainty (bjd0_uncert)	[ucd=stat.error]
+#Column	Per	(F11.7)	[0.048/314.7]? Binary star orbital period (period)	[ucd=meta.id]
+#Column	e_Per	(D14.7)	[0/7.22]? Per uncertainty (period_uncert)	[ucd=stat.error]
+#Column	Morph	(F6.3)	[-1/1.08] Morphology coefficient (morph_coeff) (3)	[ucd=src.morph.param]
+#Column	Wp-pf	(F6.3)	[0.0005/0.41]? Primary eclipse width estimate from the polychain fit to the phased lightcurve, in phase units	[ucd=src.var.amplitude]
+#Column	Dp-pf	(F9.3)	[0.00013/27772]? Primary eclipse depth estimate from the polychain fit to the phased lightcurve, in phase units	[ucd=phys.absorption.opticalDepth]
+#Column	Phip-pf	(E10.3)	[-0.5/1.5]? Phase estimate of the primary eclipse from the polychain fit to the phased lightcurve	[ucd=time.phase]
+#Column	Ws-pf	(F6.3)	[0.0019/0.41]? Secondary eclipse width estimate from the polychain fit to the phased lightcurve, in phase units	[ucd=src.var.amplitude]
+#Column	Ds-pf	(F6.3)	[0.00028/16.95]? Secondary eclipse depth estimate from the polychain fit to the phased lightcurve, in phase units	[ucd=phys.absorption.opticalDepth]
+#Column	Phis-pf	(F6.3)	[-0.171/1.39]? Phase estimate of the secondary eclipse from the polychain fit to the phased lightcurve	[ucd=time.phase]
+#Column	Wp-2g	(E10.3)	[2.5e-5/0.41]? Primary eclipse width estimate from the 2-gaussian fit to the phased lightcurve, in phase units	[ucd=src.var.amplitude]
+#Column	Dp-2g	(F6.3)	[0.00034/34.45]? Primary eclipse depth estimate from the 2-gaussian fit to the phased lightcurve, in phase units	[ucd=phys.absorption.opticalDepth]
+#Column	Phip-2g	(E10.3)	[1e-7/1]? Phase estimate of the primary eclipse from the 2-gaussian fit to the phased lightcurve	[ucd=time.phase]
+#Column	Ws-2g	(F6.3)	[0.00014/0.41]? Secondary eclipse width estimate from the 2-gaussian fit to the phased lightcurve, in phase units	[ucd=src.var.amplitude]
+#Column	Ds-2g	(F6.3)	[0.00035/17.91]? Secondary eclipse depth estimate from the 2-gaussian fit to the phased lightcurve, in phase units	[ucd=phys.absorption.opticalDepth]
+#Column	Phis-2g	(E10.3)	[6.3e-7/1]? Phase estimate of the secondary eclipse from the 2-gaussian fit to the phased lightcurve	[ucd=time.phase]
+#Column	TESSebs	(a7)	Display data from the TESS EB live database (http://tessebs.villanova.edu/)	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+
+#RESOURCE=yCat_22490018
+#Name: J/ApJS/249/18
+#Title: The ZTF catalog of periodic variable stars (Chen+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/249/18	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/249/18	    IVOID of underlying data collection
+#INFO	creator=Chen X.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..249...18C	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/249/18	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22490018	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-06-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_249_18_table2:
+#Name: J/ApJS/249/18/table2
+#Title: ZTF variables catalog
+#Column	ID	(A22)	ZTF variables catalog identifier	[ucd=meta.id;meta.main]
+#Column	Seq	(I6)	[1/781604] Internal source identifier	[ucd=meta.id]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Per	(F11.7)	[0.03/973.5] Period	[ucd=time.period]
+#Column	R21	(F6.3)	[0/71] Amplitude ratio (a_2_/a_1_)	[ucd=phot.mag;arith.ratio]
+#Column	phi21	(F6.3)	[3.14/9.5] Phase difference ({phi}_2_-2*{phi}_1_)	[ucd=time;arith.diff]
+#Column	T0	(F13.7)	HJD of minimum; HJD-2400000.5	[ucd=time.epoch]
+#Column	gmag	(F6.3)	[11.7/22]? Mean Palomar/ZTF g band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	[11.2/21.4]? Mean Palomar/ZTF r band magnitude	[ucd=phot.mag;em.opt.R]
+#Column	Per-g	(F13.7)	[0.02/18340]? Period determined in g band	[ucd=time.period]
+#Column	Per-r	(F13.7)	[0.02/13242]? Period determined in r band	[ucd=time.period]
+#Column	Ng	(I4)	[0/2084] Number of detections in g band	[ucd=meta.number]
+#Column	Nr	(I4)	[0/3300] Number of detections in r band	[ucd=meta.number]
+#Column	gAmp	(F6.3)	[0.006/8.11]? Amplitude in g band	[ucd=phot.mag;arith.ratio]
+#Column	rAmp	(F6.3)	[0.01/7]? Amplitude in r band	[ucd=phot.mag;arith.ratio]
+#Column	log(FAP-g)	(F8.3)	[-226.2/0] False alarm probability in g band	[ucd=stat.fit.goodness]
+#Column	log(FAP-r)	(F8.3)	[-223.2/0] False alarm probability in r band	[ucd=stat.fit.goodness]
+#Column	Type	(a5)	Variable type (1)	[ucd=src.class]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Table	J_ApJS_249_18_table3:
+#Name: J/ApJS/249/18/table3
+#Title: ZTF suspected variables catalog
+#Column	ID	(A22)	ZTF variables catalog identifier	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	gmag	(F6.3)	[11.1/22.1]? Mean Palomar/ZTF g band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	[11.2/21.6]? Mean Palomar/ZTF r band magnitude	[ucd=phot.mag;em.opt.R]
+#Column	Per-g	(F11.7)	[0.02/969]? Period determined in g band	[ucd=time.period]
+#Column	Per-r	(F11.7)	[0.02/956]? Period determined in r band	[ucd=time.period]
+#Column	gAmp	(F6.3)	[0.01/6]? Amplitude in g band	[ucd=phot.mag;arith.ratio]
+#Column	rAmp	(F6.3)	[0.008/5.7]? Amplitude in r band	[ucd=phot.mag;arith.ratio]
+#Column	Ng	(I4)	[0/1220] Number of detections in g band	[ucd=meta.number]
+#Column	Nr	(I4)	[0/1668] Number of detections in r band	[ucd=meta.number]
+#Column	log(FAP-g)	(F8.3)	[-124.4/0] False alarm probability in g band	[ucd=stat.fit.goodness]
+#Column	log(FAP-r)	(F8.3)	[-115.5/0] False alarm probability in r band	[ucd=stat.fit.goodness]

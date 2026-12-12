@@ -1,0 +1,71 @@
+DL 500 b'<html>\n<head>\n<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />\n<style type="text/css">\nbody { background-color: white; color: black; }\nh2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }\nul, ol { margin-left: 2em; mar'
+DL 500 b'<html>\n<head>\n<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />\n<style type="text/css">\nbody { background-color: white; color: black; }\nh2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }\nul, ol { margin-left: 2em; mar'
+DL 500 b'<html>\n<head>\n<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />\n<style type="text/css">\nbody { background-color: white; color: black; }\nh2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }\nul, ol { margin-left: 2em; mar'
+DL 500 b'<html>\n<head>\n<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />\n<style type="text/css">\nbody { background-color: white; color: black; }\nh2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }\nul, ol { margin-left: 2em; mar'
+DL 500 b'<html>\n<head>\n<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />\n<style type="text/css">\nbody { background-color: white; color: black; }\nh2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }\nul, ol { margin-left: 2em; mar'
+{
+ "name": "ctrlE_WD3905",
+ "sid": 3905335598144227200,
+ "source_errors": {
+  "nsc": "RuntimeError('NSC TAP unavailable: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\\r\\n<VOTABLE xmlns=\"http://www.ivoa.net/xml/VOTable/v1.2\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.2\">\\r\\n  <RESOURCE type=\"results\">\\r\\n    <IN')"
+ },
+ "n_detections": {
+  "PS1": 136,
+  "SDSS": 7
+ },
+ "track_nights": 34,
+ "track_moving_check_masyr": 525.3516217670118,
+ "E1": {
+  "pmra": -352.2308915465647,
+  "pmdec": -389.77907272394907,
+  "pm": 525.3516217670118,
+  "e_pmra": 4.417995303642212,
+  "e_pmdec": 5.6250105269696915,
+  "e_pm": 5.836346984826877,
+  "n_used": 70,
+  "n_nights": 34,
+  "span_yr": 12.300506028199834,
+  "epoch_min": 2002.1930184804928,
+  "epoch_max": 2014.4935245086926,
+  "by_survey": {
+   "PS1": 69,
+   "SDSS": 1
+  },
+  "pm_pre2015.5": [
+   -352.2308915465647,
+   -389.77907272394907,
+   525.3516217670118,
+   12.300506028199834
+  ],
+  "pm_no_NSC": [
+   -352.2308915465647,
+   -389.77907272394907,
+   525.3516217670118,
+   12.300506028199834
+  ],
+  "gaia_pm": 519.19904,
+  "gaia_pm_err": 0.15695827001709875,
+  "ref_pm": 519.19904,
+  "z": 1.0538026737028405,
+  "frac": 1.0118501408766316,
+  "pass": true
+ },
+ "E2": {
+  "cat_plx": 26.469110354129302,
+  "cat_plx_err": 0.2771821,
+  "refit_error": "DataLink EPOCH_ASTROMETRY returned no data",
+  "refit": null,
+  "z_dr4_vs_dr3": -0.4798254148902004
+ },
+ "E3": {
+  "plx_used": 26.469110354129302,
+  "plx_err_used": 0.2771821,
+  "pm_used": 525.3516217670118,
+  "v16": 92.66267861229748,
+  "v50": 94.08179016109995,
+  "v84": 95.5260271020682,
+  "v_point": 94.08754465558948,
+  "frac_nonpos_plx": 0.0,
+  "pass": false
+ }
+}

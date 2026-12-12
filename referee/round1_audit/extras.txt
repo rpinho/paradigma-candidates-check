@@ -1,0 +1,48 @@
+filtercode  oid               exptime
+zi          419305300010333   30         59
+zr          1413215300007231  30          8
+dtype: int64
+          jd filtercode        oc        d
+2.456866e+06          G -5.407577 1.075003
+2.457713e+06          G  3.700401 2.770399
+2.457948e+06          G -0.512627 2.830242
+2.458425e+06          G  1.812246 2.826925
+2.458599e+06          G  1.717417 2.823528
+2.458686e+06          G -0.051155 2.750750
+2.459203e+06         zi  1.125241 1.333507
+2.459261e+06         zi  2.054251 1.600172
+2.459637e+06         zi  1.234698 1.476357
+2.460059e+06         zi  0.752265 1.538406
+2.460260e+06         zi -1.730269 1.371124
+2.460399e+06         zi -1.371582 1.335854
+2.460451e+06         zi -2.830119 1.387524
+median, rms, split 0.7522645513026589 2.3187391225572425 jd
+False    0.752265
+True     0.833131
+Name: oc, dtype: float64
+G depths median    2.808253
+max       2.841532
+Name: d, dtype: float64 closest 0.05115488294208603
+zi depths median    1.396481
+max       1.609129
+Name: d, dtype: float64 closest 0.7522645513026589
+zr depths median   NaN
+max      NaN
+Name: d, dtype: float64 closest 9.24255606516769
+LS 67 191.2472056380148 0.31602128503212773
+LS 78 191.24350879204556 0.20561362354481125
+LS 145 191.24609336939704 0.21975220795281197
+split jd
+False   -1.371582
+True     1.589746
+Name: oc, dtype: float64
+singletons 20
+split jd
+False    0.833131
+True    -0.853588
+Name: oc, dtype: float64
+singletons 7
+| Semi-amplitude of the twice-per-orbit signal in the aperture | 2.86 ppt mean; sector scatter 0.27 ppt; range 2.49 to 3.27 (ppt = parts per thousand) |
+- Intrinsic semi-amplitude ≈ 5.6 ppt (0.56%). Assumes the target supplies 51% of the aperture light, from a rough model (each Gaia star a round Gaussian of 0.8 pixel; a star of almost the same brightness, G_RP = 12.9 against 12.8, sits 22.5 arcsec away, one TE
+- The signal is tidal (ellipsoidal). Rests on: two cycles per orbit, minima at conjunction, and an amplitude stable to 10% over 7.8 years. A random phase would pass the conjunction test 10% of the time, so this is supporting evidence, not proof.
+1. Photometry: light minima at BJD_TDB 2461406.607 ± 0.011 (2027-01-01 02:33 UTC, ± 16 min) and every 0.7804738 ± 0.0000031 d after it, semi-amplitude 0.5 to 0.6% in an uncrowded aperture. Minima off this schedule by more than 3σ, or an amplitude that has chan

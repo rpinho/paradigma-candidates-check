@@ -1,0 +1,44 @@
+C.D.S.  -  SIMBAD4 rel 1.8  -  2026.12.12CET22:52:22
+
+coord 166.677924 -4.170419 (ICRS, J2000, 2000.0), radius: 5 arcsec
+------------------------------------------------------------------
+
+Object 2MASS J11064277-0410123  ---  WD*  ---  OID=@16183247   (@@-1,255)  ---  coobox=14622
+
+Coordinates(ICRS,ep=J2000,eq=2000): 11 06 42.7537289280  -04 10 13.247312880 (Opt ) A [0.1094 0.0939 90] 2020yCat.1350....0G
+Coordinates(FK4,ep=B1950,eq=1950): 11 04 10.2642660201  -03 53 58.524644323
+Coordinates(Gal,ep=J2000,eq=2000): 259.9892909209795  +49.7650732095057
+hierarchy counts: #parents=0, #children=0, #siblings=0
+Proper motions: -44.399 -14.925 [0.136 0.110 90] A 2020yCat.1350....0G
+Parallax: 2.6785 [0.1376] A 2020yCat.1350....0G
+Radial Velocity: ~ [~ ~ ] ~ ~                  
+Redshift: ~ [~ ~ ] ~ ~                  
+cz: ~ [~ ~ ] ~ ~                  
+Flux G : 17.695618 [0.004233] C 2020yCat.1350....0G
+Flux I : 17.648 [0.13] C 2005yCat.2263....0T
+Flux J : 16.683 [0.134] C 2003yCat.2246....0C
+Flux H : 16.456 [0.230] D 2003yCat.2246....0C
+Flux K : 15.377 [0.189] D 2003yCat.2246....0C
+Flux g : 17.6183 [0.0115] C 2017yCat.2349....0C
+Flux r : 17.8780 [0.0109] C 2017yCat.2349....0C
+Flux i : 17.9414 [0.0047] B 2017yCat.2349....0C
+Flux z : 17.8767 [0.0107] C 2017yCat.2349....0C
+Spectral type: DA E 2024A&A...682A...5V
+Morphological type: ~ ~ ~
+Angular size:     ~     ~   ~ (~)  ~ ~
+
+Identifiers (7):
+   Gaia DR2 3788606324138190848         Gaia DR3 3788606324138190848         TIC 53206761                       
+   2MASS J11064277-0410123              WISE J110642.72-041013.1             PSO J166.6779-04.1704              
+   DENIS J110642.7-041013                                                                                       
+
+Bibcodes  1850-2027 () (4):
+  2026ApJ..1009L..39C  2024A&A...682A...5V  2021MNRAS.508.3877G  2019MNRAS.482.4570G
+
+Measures (distance:2  MK:1  PLX:2  PM:2  ):
+distance:2MK:1PLX:2PM:2
+
+Notes (0) :
+
+================================================================================
+

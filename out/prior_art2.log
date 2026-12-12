@@ -1,0 +1,47 @@
+===== B
+  SIMBAD: "!! No astronomical object found : \n coord 110.921898 -36.682117 (ICRS, J2000, 2000.0), radius: 5 arcsec\n"
+  VSX: []
+  GaiaDR3_vari_summary: []
+  GaiaDR3_vari_EB: []
+  Chen2020_ZTF_periodic: []
+  TESS_EB_Prsa2022: []
+  GentileFusillo2021_WD: []
+  ASASSN_vars: []
+  ATLAS_vars_Heinze2018: []
+  Rebassa_WDMS: []
+  all_vizier_tables: ["B/denis/denis | DENIS output", "I/243/out | * output (out of 526,280,881 stars)", "I/252/out | * output (out of 526,280,881 stars)", "I/254/out | output (out of 25,258,765 positions)", "I/255/out | output (out of 25,258,765 positions)", "I/284/out | data (around 0+0)", "I/297/out | Example of the an output of NOMAD-1", "I/305/out | records of GSC2.3.2 (near 0+0)", "I/312/sample | PPMX Sample", "I/317/sample | Example of formatted output", "I/319/xpm | formatted catalog (on a total of 313,610,083 sources)", "I/320/spm4 | SPM4 output (out of 103319647 stars)", "I/322A/out | UCAC4 output (out of 113780093 stars)", "I/324/igsl3 | the IGSL3 data release", "I/327/cmc15 | catalog output", "I/337/gaia | GaiaSource data", "I/339/hsoy | The HSOY catalogue (583001653 sources)", "I/340/ucac5 | UCAC5 catalog (107,758,513 sources)", "I/345/gaia2 | GaiaSource DR2 data", "I/347/gaia2dis | Estimating d
+===== C
+  SIMBAD: "C.D.S.  -  SIMBAD4 rel 1.8  -  2026.12.12CET21:56:04\n\ncoord 166.677924 -4.170419 (ICRS, J2000, 2000.0), radius: 5 arcsec\n------------------------------------------------------------------\n\nObject 2MASS J11064277-0410123  ---  WD*  ---  OID=@16183247   (@@-1,255)  ---  coobox=14622\n\nCoordinates(ICRS,ep=J2000,eq=2000): 11 06 42.7537289280  -04 10 13.247312880 (Opt ) A [0.1094 0.0939 90] 2020yCat.1350....0G\nCoordinates(FK4,ep=B1950,eq=1950): 11 04 10.2642660201  -03 53 58.524644323\nCoordinates(Gal,ep=J2000,eq=2000): 259.9892909209795  +49.7650732095057\nhierarchy counts: #parents=0, #children=0, #siblings=0\nProper motions: -44.399 -14.925 [0.136 0.110 90] A 2020yCat.1350....0G\nParallax: 2.6785 [0.1376] A 2020yCat.1350....0G\nRadial Velocity: ~ [~ ~ ] ~ ~                  \nRedshift: ~ [~ ~ ] ~ ~                  \ncz: ~ [~ ~ ] ~ ~                  \nFlux G : 17.695618 [0.004233]
+  VSX: []
+  GaiaDR3_vari_summary: []
+  GaiaDR3_vari_EB: []
+  Chen2020_ZTF_periodic: []
+  TESS_EB_Prsa2022: []
+  GentileFusillo2021_WD: [{"_r": "0.056", "recno": "264877", "WDJname": "WDJ110642.75-041013.25", "GaiaEDR3": "3788606324138190848", "GaiaDR2": "3788606324138190848", "EDR3Name": "Gaia EDR3 3788606324138190848", "RA_ICRS": "166.67794268587", "e_RA_ICRS": "0.109417", "DE_ICRS": "-4.1704128081", "e_DE_ICRS": "0.093888", "Plx": "2.6785", "e_Plx": "0.1376", "RPlx": "19.463", "ZPcor": "-0.022572", "Pwd": "0.891232", "density": "41", "SolID": "1636042515805110273", "RandomI": "1310628335", "Epoch": "2016", "PM": "46.84", "e_PM": "0.1335", "pmRA": "-44.399", "e_pmRA": "0.136", "pmDE": "-14.925", "e_pmDE": "0.1102", "RADEcor": "-0.0415", "RAPlxcor": "-0.119", "RApmRAcor": "0.0045", "RApmDEcor": "0.2508", "DEPlxcor": "-0.289", "DEpmRAcor": "0.1516", "DEpmDEcor": "0.0348", "PlxpmRAcor": "0.2381", "PlxpmDEcor": "-0.4183", "pmRApmDEcor": "-0.1452", "NAL": "165", "NAC": "0", "NgAL": "164", "NbAL": "1", "gofAL": "0.1238", "ch
+  ASASSN_vars: []
+  ATLAS_vars_Heinze2018: []
+  Rebassa_WDMS: []
+  all_vizier_tables: "error ChunkedEncodingError(ProtocolError('Response ended prematurely'))"
+===== E
+  SIMBAD: "!! No astronomical object found : \n coord 175.668889 20.337766 (ICRS, J2000, 2000.0), radius: 5 arcsec\n"
+  VSX: []
+  GaiaDR3_vari_summary: []
+  GaiaDR3_vari_EB: []
+  Chen2020_ZTF_periodic: []
+  TESS_EB_Prsa2022: []
+  GentileFusillo2021_WD: []
+  ASASSN_vars: []
+  ATLAS_vars_Heinze2018: []
+  Rebassa_WDMS: []
+  all_vizier_tables: "error HTTPError('504 Server Error: Gateway Time-out for url: https://vizier.cfa.harvard.edu/viz-bin/votable')"
+  SIMBAD_J2000pos: "!! No astronomical object found : \n coord 175.66793629132712 20.341768833333333 (ICRS, J2000, 2000.0), radius: 5 arcsec\n"
+  VSX_J2000pos: []
+  GaiaDR3_vari_summary_J2000pos: []
+  GaiaDR3_vari_EB_J2000pos: []
+  Chen2020_ZTF_periodic_J2000pos: []
+  TESS_EB_Prsa2022_J2000pos: []
+  GentileFusillo2021_WD_J2000pos: []
+  ASASSN_vars_J2000pos: []
+  ATLAS_vars_Heinze2018_J2000pos: []
+  Rebassa_WDMS_J2000pos: []
+  all_vizier_tables_J2000pos: "error HTTPError('504 Server Error: Gateway Time-out for url: https://vizier.cfa.harvard.edu/viz-bin/votable')"
