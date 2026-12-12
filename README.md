@@ -1,5 +1,9 @@
 # Three Paradigma "Mapping the Universe" candidates: an independent check (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25137353.svg)](https://doi.org/10.5281/zenodo.25137353)
+
+v1.0: doi:10.5281/zenodo.25137354 (the badge's concept DOI resolves to the latest version).
+
 An independent check of three of the 20 astronomy candidates that [Paradigma](https://paradigma.inc) released on
 its Flywheel platform on 2026-12-12 (problem "Mapping the Universe"). These are the three that public TESS, ZTF,
 Gaia DR4, SDSS and Pan-STARRS data can test in days. The tests were frozen before any target data was downloaded,
